@@ -1,0 +1,9 @@
+# dsh-whale-ore 挂载声明（cordis bundle patch）
+# DSH 宿主启动时按 package.json 的 dsh.bundle.patch 读取本文件，
+# 把 dsh-whale-ore 插入配置树（insert 块）。name 指向包名，宿主
+# 解析到 node_modules/dsh-whale-ore 的 main 入口（lib/index.js）。
+# 顶层必须是 YAML 数组（parsePatchList 校验）。禁止对该插件二次 insert，
+# 否则同一文件双实例注册会冲突（同 onebot 事故：DE VLOG 双实例=撞车）。
+- insert:
+  - id: dsh-whale-ore
+    name: dsh-whale-ore

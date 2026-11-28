@@ -1,0 +1,14 @@
+node_modules/
+whale-ore/
+state.json
+config.json
+diag.log
+*.db
+*.db-journal
+*.tgz
+*.zip
+.DS_Store
+Thumbs.db
+# 使用者自己的角色文案与图片，不入库
+texts/
+assets/maid*.png
