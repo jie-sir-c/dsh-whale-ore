@@ -19,7 +19,7 @@
 ## 安装
 
 ```bash
-git clone https://github.com/<your-name>/dsh-whale-ore.git
+git clone https://github.com/jie-sir-c/dsh-whale-ore.git
 cd dsh-whale-ore
 ```
 
